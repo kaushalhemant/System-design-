@@ -73,7 +73,14 @@ movie_ticket_system/
 
 ### Compilation
 
-Using **GCC (g++)**:
+Using **Make** (Linux, macOS, or Git Bash on Windows):
+```bash
+make          # builds movie_booking
+make run      # starts the menu
+make clean    # removes the binary
+```
+
+Using **GCC (g++)** directly:
 ```bash
 g++ -std=c++11 main.cpp -o movie_booking
 ```
@@ -151,6 +158,12 @@ For the complete low-level design document including Noun-Verb analysis, Class R
 
 ---
 
+## 📄 License
+
+MIT. See [LICENSE](LICENSE).
+
+---
+
 ## 👤 Author
 
-- **Hemant** (`hemuh877@gmail.com`)
+- **Hemant Kaushal** (`hemuh877@gmail.com`)

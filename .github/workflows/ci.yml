@@ -1,0 +1,22 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Build with warnings enabled
+        run: g++ -std=c++17 -O2 -Wall -Wextra -o movie_booking main.cpp
+
+      - name: Smoke test (open menu, then exit)
+        run: printf '0\n' | ./movie_booking
